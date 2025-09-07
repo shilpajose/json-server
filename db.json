@@ -1,0 +1,133 @@
+{
+  "videos": [
+    {
+      "id": "5489",
+      "caption": "React Tutorial",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcR5U16C8yXgBpl7-Bc7Itjx3_LRl425zINA&s",
+      "youtubeLink": "https://www.youtube.com/embed/CgkZ7MvWUAA"
+    },
+    {
+      "id": "29a0",
+      "caption": "Javascript Tutorial",
+      "imageUrl": "https://phoneunder.wordpress.com/wp-content/uploads/2016/03/javascript-logo-png.png",
+      "youtubeLink": "https://www.youtube.com/embed/lfmg-EJ8gm4"
+    },
+    {
+      "id": "a00d",
+      "caption": "Css Tutorial",
+      "imageUrl": "https://blog.ebaconline.com.br/blog/wp-content/uploads/2023/08/image2-5.png",
+      "youtubeLink": "https://www.youtube.com/embed/wRNinF7YQqQ"
+    },
+    {
+      "id": "24cf",
+      "caption": "Html ",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/1200px-HTML5_logo_and_wordmark.svg.png",
+      "youtubeLink": "https://www.youtube.com/embed/qz0aGYrrlhU"
+    },
+    {
+      "id": "7336",
+      "caption": "Loka movie trailers",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZThiYjY3ODUtOGM4Yy00OGE0LTliM2UtYjFlNDY0Mzg3OWJlXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/64XHtNWTB5o"
+    },
+    {
+      "id": "38fa",
+      "caption": "Onam Song",
+      "imageUrl": "https://s.saregama.tech/image/c/m/a/bd/13/onam_mood_ott_1440_1751534017.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/GJZAcj4P99g"
+    }
+  ],
+  "Categories": [
+    {
+      "id": "0464",
+      "categoryName": "Tutorialss",
+      "allVideos": [
+        {
+          "id": "5489",
+          "caption": "React Tutorial",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcR5U16C8yXgBpl7-Bc7Itjx3_LRl425zINA&s",
+          "youtubeLink": "https://www.youtube.com/embed/CgkZ7MvWUAA"
+        },
+        {
+          "id": "a00d",
+          "caption": "Css Tutorial",
+          "imageUrl": "https://blog.ebaconline.com.br/blog/wp-content/uploads/2023/08/image2-5.png",
+          "youtubeLink": "https://www.youtube.com/embed/wRNinF7YQqQ"
+        },
+        {
+          "id": "29a0",
+          "caption": "Javascript Tutorial",
+          "imageUrl": "https://phoneunder.wordpress.com/wp-content/uploads/2016/03/javascript-logo-png.png",
+          "youtubeLink": "https://www.youtube.com/embed/lfmg-EJ8gm4"
+        },
+        {
+          "id": "24cf",
+          "caption": "Html ",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/1200px-HTML5_logo_and_wordmark.svg.png",
+          "youtubeLink": "https://www.youtube.com/embed/qz0aGYrrlhU"
+        }
+      ]
+    },
+    {
+      "categoryName": "Trailers",
+      "allVideos": [],
+      "id": "ef8a"
+    },
+    {
+      "id": "f5f7",
+      "categoryName": "Movies",
+      "allVideos": [
+        {
+          "id": "7336",
+          "caption": "Loka movie trailers",
+          "imageUrl": "https://m.media-amazon.com/images/M/MV5BZThiYjY3ODUtOGM4Yy00OGE0LTliM2UtYjFlNDY0Mzg3OWJlXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+          "youtubeLink": "https://www.youtube.com/embed/64XHtNWTB5o"
+        }
+      ]
+    },
+    {
+      "categoryName": "Songs",
+      "allVideos": [
+        {
+          "id": "38fa",
+          "caption": "Onam Song",
+          "imageUrl": "https://s.saregama.tech/image/c/m/a/bd/13/onam_mood_ott_1440_1751534017.jpg",
+          "youtubeLink": "https://www.youtube.com/embed/GJZAcj4P99g"
+        }
+      ],
+      "id": "4137"
+    }
+  ],
+  "history": [
+    {
+      "id": "656e",
+      "caption": "Javascript Tutorial",
+      "youtubeLink": "https://www.youtube.com/embed/lfmg-EJ8gm4",
+      "timeStamp": "8/30/2025, 7:12:54 AM"
+    },
+    {
+      "id": "d9d1",
+      "caption": "Css Tutorial",
+      "youtubeLink": "https://www.youtube.com/embed/wRNinF7YQqQ",
+      "timeStamp": "8/30/2025, 7:13:07 AM"
+    },
+    {
+      "id": "525e",
+      "caption": "React Tutorial",
+      "youtubeLink": "https://www.youtube.com/embed/CgkZ7MvWUAA",
+      "timeStamp": "8/30/2025, 9:19:50 AM"
+    },
+    {
+      "id": "c5e5",
+      "caption": "Html ",
+      "youtubeLink": "https://www.youtube.com/embed/qz0aGYrrlhU",
+      "timeStamp": "8/30/2025, 5:19:20 PM"
+    },
+    {
+      "id": "dc02",
+      "caption": "Css Tutorial",
+      "youtubeLink": "https://www.youtube.com/embed/wRNinF7YQqQ",
+      "timeStamp": "9/6/2025, 9:20:34 PM"
+    }
+  ]
+}
